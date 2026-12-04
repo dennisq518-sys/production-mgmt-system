@@ -1,0 +1,20 @@
+{
+  "name": "production-mgmt-system",
+  "version": "0.1.0",
+  "private": true,
+  "description": "生產管理系統 - 離線通用版網頁應用 (Offline Production Management Web App)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.2",
+    "vite": "^5.4.8"
+  }
+}
